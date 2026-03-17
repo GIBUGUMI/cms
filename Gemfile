@@ -32,7 +32,7 @@ gem "solid_cable", "3.0.12"
 
 gem "bootstrap", "5.3.8"
 gem "friendly_id", "5.6.0"
-gem "devise", "5.0.0"
+gem "devise", "5.0.3"
 
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", "1.21.1", require: false
