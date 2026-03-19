@@ -38,7 +38,7 @@ gem "devise", "5.0.0"
 gem "bootsnap", "1.21.1", require: false
 
 # Deploy this application anywhere as a Docker container [https://kamal-deploy.org]
-gem "kamal", "2.10.1", require: false
+gem "kamal", "2.11.0", require: false
 
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
 gem "thruster", "0.1.17", require: false
